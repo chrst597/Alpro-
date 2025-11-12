@@ -3,5 +3,7 @@ project(ProyekKonsolGit C)
 
 set(CMAKE_C_STANDARD 23)
 
-add_executable(ProyekKonsolGit main.c
-        " .gitignore.c")
+add_executable(ProyekKonsolGit
+        CreateStudentFile.c
+        ReadStudentFile.c
+)
